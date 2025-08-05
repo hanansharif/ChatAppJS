@@ -1,0 +1,146 @@
+[
+  {
+    "id": "1",
+    "name": "John Doe",
+    "image": "https://randomuser.me/api/portraits/men/1.jpg",
+    "lastMessage": "Hello!",
+    "time": "10:30 AM",
+    "isRead": false
+  },
+  {
+    "id": "2",
+    "name": "Jane Smith",
+    "image": "https://randomuser.me/api/portraits/women/2.jpg",
+    "lastMessage": "How are you?",
+    "time": "9:45 AM",
+    "isRead": false
+  },
+  {
+    "id": "3",
+    "name": "Charlie",
+    "image": "https://randomuser.me/api/portraits/men/3.jpg",
+    "lastMessage": "Hello!",
+    "time": "10:30 AM",
+    "isRead": false
+  },
+  {
+    "id": "4",
+    "name": "David Lee",
+    "image": "https://randomuser.me/api/portraits/men/4.jpg",
+    "lastMessage": "See you later!",
+    "time": "11:00 AM",
+    "isRead": true
+  },
+  {
+    "id": "5",
+    "name": "Emily White",
+    "image": "https://randomuser.me/api/portraits/women/5.jpg",
+    "lastMessage": "What's up?",
+    "time": "12:15 PM",
+    "isRead": true
+  },
+  {
+    "id": "6",
+    "name": "Frank Miller",
+    "image": "https://randomuser.me/api/portraits/men/6.jpg",
+    "lastMessage": "Okay, sounds good.",
+    "time": "1:30 PM",
+    "isRead": true
+  },
+  {
+    "id": "7",
+    "name": "Grace Brown",
+    "image": "https://randomuser.me/api/portraits/women/7.jpg",
+    "lastMessage": "Let's catch up soon.",
+    "time": "2:45 PM",
+    "isRead": false
+  },
+  {
+    "id": "8",
+    "name": "Henry Wilson",
+    "image": "https://randomuser.me/api/portraits/men/8.jpg",
+    "lastMessage": "I'll be there.",
+    "time": "3:00 PM",
+    "isRead": false
+  },
+  {
+    "id": "9",
+    "name": "Isabella Garcia",
+    "image": "https://randomuser.me/api/portraits/women/9.jpg",
+    "lastMessage": "Great idea!",
+    "time": "4:20 PM",
+    "isRead": false
+  },
+  {
+    "id": "10",
+    "name": "Jack Rodriguez",
+    "image": "https://randomuser.me/api/portraits/men/10.jpg",
+    "lastMessage": "On my way.",
+    "time": "5:30 PM",
+    "isRead": true
+  },
+  {
+    "id": "11",
+    "name": "Kelly Martinez",
+    "image": "https://randomuser.me/api/portraits/women/11.jpg",
+    "lastMessage": "Just finished.",
+    "time": "6:15 PM",
+    "isRead": true
+  },
+  {
+    "id": "12",
+    "name": "Liam Anderson",
+    "image": "https://randomuser.me/api/portraits/men/12.jpg",
+    "lastMessage": "Call me later.",
+    "time": "7:00 PM",
+    "isRead": true
+  },
+  {
+    "id": "13",
+    "name": "Mia Thomas",
+    "image": "https://randomuser.me/api/portraits/women/13.jpg",
+    "lastMessage": "Good night!",
+    "time": "8:45 PM",
+    "isRead": false
+  },
+  {
+    "id": "14",
+    "name": "Noah Jackson",
+    "image": "https://randomuser.me/api/portraits/men/14.jpg",
+    "lastMessage": "Sweet dreams.",
+    "time": "9:30 PM",
+    "isRead": false
+  },
+  {
+    "id": "15",
+    "name": "Olivia White",
+    "image": "https://randomuser.me/api/portraits/women/15.jpg",
+    "lastMessage": "Talk to you tomorrow.",
+    "time": "10:15 PM",
+    "isRead": false
+  },
+  {
+    "id": "16",
+    "name": "Peter Harris",
+    "image": "https://randomuser.me/api/portraits/men/16.jpg",
+    "lastMessage": "Have a great day!",
+    "time": "8:00 AM",
+    "isRead": true
+  },
+  {
+    "id": "17",
+    "name": "Quinn Martin",
+    "image": "https://randomuser.me/api/portraits/women/17.jpg",
+    "lastMessage": "See you soon!",
+    "time": "8:30 AM",
+    "isRead": true
+  },
+  {
+    "id": "18",
+    "name": "Ryan Thompson",
+    "image": "https://randomuser.me/api/portraits/men/18.jpg",
+    "lastMessage": "How's it going?",
+    "time": "9:00 AM",
+    "isRead": true
+  }
+]

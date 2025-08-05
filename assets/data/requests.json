@@ -1,0 +1,114 @@
+{
+  "receivedRequests": [
+    {
+      "id": "1",
+      "name": "Alice Johnson",
+      "image": "https://randomuser.me/api/portraits/women/1.jpg",
+      "description": "Loves coding and coffee."
+    },
+    {
+      "id": "2",
+      "name": "Bob Williams",
+      "image": "https://randomuser.me/api/portraits/men/2.jpg",
+      "description": "A tech enthusiast who enjoys AI."
+    },
+    {
+      "id": "3",
+      "name": "Charlie Brown",
+      "image": "https://randomuser.me/api/portraits/men/3.jpg",
+      "description": "Cybersecurity expert and gamer."
+    },
+    {
+      "id": "4",
+      "name": "David Davis",
+      "image": "https://randomuser.me/api/portraits/men/4.jpg",
+      "description": "Passionate about web development."
+    },
+    {
+      "id": "5",
+      "name": "Eve Miller",
+      "image": "https://randomuser.me/api/portraits/women/5.jpg",
+      "description": "Data science enthusiast and problem solver."
+    }
+  ],
+  "sentRequests": [
+    {
+      "id": "6",
+      "name": "Frank Wilson",
+      "image": "https://randomuser.me/api/portraits/men/6.jpg",
+      "description": "Mobile app developer and designer."
+    },
+    {
+      "id": "7",
+      "name": "Grace Moore",
+      "image": "https://randomuser.me/api/portraits/women/7.jpg",
+      "description": "Cloud computing and network expert."
+    },
+    {
+      "id": "8",
+      "name": "Henry Taylor",
+      "image": "https://randomuser.me/api/portraits/men/8.jpg",
+      "description": "Front-end developer and UI/UX designer."
+    },
+    {
+      "id": "9",
+      "name": "Ivy Anderson",
+      "image": "https://randomuser.me/api/portraits/women/9.jpg",
+      "description": "Back-end developer and database administrator."
+    },
+    {
+      "id": "10",
+      "name": "Jack Thomas",
+      "image": "https://randomuser.me/api/portraits/men/10.jpg",
+      "description": "Embedded systems and IoT enthusiast."
+    },
+    {
+      "id": "11",
+      "name": "Kelly Jackson",
+      "image": "https://randomuser.me/api/portraits/women/11.jpg",
+      "description": "Machine learning and AI researcher."
+    },
+    {
+      "id": "12",
+      "name": "Liam White",
+      "image": "https://randomuser.me/api/portraits/men/12.jpg",
+      "description": "Full-stack developer and project manager."
+    },
+    {
+      "id": "13",
+      "name": "Mia Harris",
+      "image": "https://randomuser.me/api/portraits/women/13.jpg",
+      "description": "DevOps engineer and automation expert."
+    },
+    {
+      "id": "14",
+      "name": "Noah Martin",
+      "image": "https://randomuser.me/api/portraits/men/14.jpg",
+      "description": "Game developer and virtual reality enthusiast."
+    },
+    {
+      "id": "15",
+      "name": "Olivia Thompson",
+      "image": "https://randomuser.me/api/portraits/women/15.jpg",
+      "description": "Software architect and system designer."
+    },
+    {
+      "id": "16",
+      "name": "Peter Garcia",
+      "image": "https://randomuser.me/api/portraits/men/16.jpg",
+      "description": "QA engineer and testing specialist."
+    },
+    {
+      "id": "17",
+      "name": "Quinn Rodriguez",
+      "image": "https://randomuser.me/api/portraits/women/17.jpg",
+      "description": "Technical writer and documentation expert."
+    },
+    {
+      "id": "18",
+      "name": "Ryan Martinez",
+      "image": "https://randomuser.me/api/portraits/men/18.jpg",
+      "description": "Data analyst and business intelligence developer."
+    }
+  ]
+}
